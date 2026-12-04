@@ -255,11 +255,11 @@ namespace nap
             Logger::info("Removed drive '%s' at '%s'", mp->first.c_str(), mp->second.c_str());
             std::string target = mp->second;
             mp = mMountMap.erase(mp);
-            driveRemoved(mp->second); configChanged();
 
             // unmount, delete and remove it
+            driveRemoved(target); configChanged();
             if (!unmount(target))
-                Logger::error("Unable to unmount '%s'", mp->second.c_str());
+                Logger::error("Unable to unmount '%s'", target.c_str());
         }
 
         // Mount new drives
