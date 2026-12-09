@@ -97,7 +97,7 @@ namespace nap
 		/**
 		 * @return mount point (root)
 		 */
-		const std::string& getMountPoint() const { assert(mConfig != nullptr); return mMountPoint; }
+		const std::string& getMountPoint() const { return mMountPoint; }
 
 		// Called when a drive is mounted
 		Signal<const std::string&> driveAdded;
