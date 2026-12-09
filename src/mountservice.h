@@ -94,6 +94,11 @@ namespace nap
 		 */
 		bool getReadOnly() const { assert(mConfig != nullptr); return mConfig->mReadOnly; }
 
+		/**
+		 * @return mount point (root)
+		 */
+		const std::string& getMountPoint() const { assert(mConfig != nullptr); return mMountPoint; }
+
 		// Called when a drive is mounted
 		Signal<const std::string&> driveAdded;
 
